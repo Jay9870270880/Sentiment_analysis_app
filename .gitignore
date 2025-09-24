@@ -1,0 +1,58 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+venv/
+*.log
+
+# ------------------------
+# Jupyter Notebooks
+# ------------------------
+.ipynb_checkpoints/
+
+# ------------------------
+# OS / Editor Files
+# ------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ------------------------
+# Model / Data Artifacts
+# ------------------------
+*.pkl
+*.joblib
+*.pt
+*.bin
+*.h5
+*.safetensors
+*.onnx
+*.ckpt
+
+# Ignore entire trained model directories
+sentiment_model/
+baseline_model/
+checkpoints/
+models/
+
+# ------------------------
+# Datasets
+# ------------------------
+*.csv
+*.tsv
+*.json
+*.zip
+*.gz
+*.tar
+*.xlsx
+
+# ------------------------
+# Streamlit / FastAPI cache
+# ------------------------
+.streamlit/
